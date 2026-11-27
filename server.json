@@ -3,8 +3,16 @@
   "name": "io.github.theluckystrike/recipe-nutrition-calculator-mcp",
   "title": "Recipe Nutrition Calculator",
   "description": "Recipe nutrition from ingredient lines: USDA FoodData Central values, per serving, FDA rounding.",
-  "version": "1.0.0",
-  "websiteUrl": "https://recipetool.net/nutrition-calculator",
-  "repository": { "url": "https://github.com/theluckystrike/recipe-nutrition-calculator-mcp", "source": "github" },
-  "remotes": [ { "type": "streamable-http", "url": "https://recipe-nutrition-calculator-mcp.lipmichal.workers.dev/mcp" } ]
+  "version": "1.0.1",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/recipe-nutrition-calculator-mcp/",
+  "repository": {
+    "url": "https://github.com/theluckystrike/recipe-nutrition-calculator-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://recipe-nutrition-calculator-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
 }
